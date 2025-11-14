@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Manage Nova Commerce profile, loyalty, and personalized journeys in one dashboard." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Nova Commerce | Profile</title>
+  </head>
+  <body>
+    <header class="site-header" data-component="navbar"></header>
+    <section data-component="search"></section>
+    <main>
+      <section data-section="profile"></section>
+      <section data-section="tracking"></section>
+      <section data-section="wishlist"></section>
+    </main>
+    <footer class="site-footer glass" data-component="footer"></footer>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/ScrollTrigger.min.js"></script>
+    <script type="module">
+      import { initProfile } from "./js/pages/profile.js";
+      initProfile();
+    </script>
+  </body>
+</html>
+
